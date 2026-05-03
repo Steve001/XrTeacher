@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment
+backend/.env
+
+# Database
+*.db
+
+# Generated videos
+backend/static/videos/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/

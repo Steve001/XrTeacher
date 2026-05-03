@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+  <defs>
+    <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#37474f"/><stop offset="100%" stop-color="#263238"/></linearGradient>
+    <linearGradient id="flr" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3e2723"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient>
+    <linearGradient id="wll" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#37474f"/><stop offset="100%" stop-color="#455a64"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ff6f00" stop-opacity="0.6"/><stop offset="100%" stop-color="#ff6f00" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="180" fill="url(#ceil)"/>
+  <rect x="300" y="160" width="200" height="8" fill="#546e7a"/><rect x="800" y="160" width="200" height="8" fill="#546e7a"/><rect x="1300" y="160" width="200" height="8" fill="#546e7a"/>
+  <rect y="180" width="1600" height="370" fill="url(#wll)"/>
+  <rect y="550" width="1600" height="250" fill="url(#flr)"/>
+  <!-- Title -->
+  <rect x="500" y="200" width="600" height="60" fill="#e65100" rx="5"/>
+  <text x="800" y="240" text-anchor="middle" fill="#fff" font-size="30" font-family="serif" font-weight="bold">火药展厅</text>
+  <!-- Center exhibit: firework/rocket -->
+  <ellipse cx="800" cy="400" rx="100" ry="100" fill="url(#glow)"/>
+  <!-- Rocket body -->
+  <rect x="785" y="300" width="30" height="120" fill="#546e7a" rx="5"/>
+  <polygon points="785,300 800,260 815,300" fill="#c62828"/>
+  <!-- Fins -->
+  <polygon points="785,400 770,430 785,420" fill="#e65100"/>
+  <polygon points="815,400 830,430 815,420" fill="#e65100"/>
+  <!-- Flame -->
+  <ellipse cx="800" cy="440" rx="15" ry="30" fill="#ff9800" opacity="0.8"/>
+  <ellipse cx="800" cy="450" rx="10" ry="20" fill="#ffc107"/>
+  <ellipse cx="800" cy="455" rx="5" ry="12" fill="#fff"/>
+  <!-- Label -->
+  <text x="800" y="510" text-anchor="middle" fill="#ffab40" font-size="14" font-family="sans-serif">古代火箭</text>
+  <!-- Wall panels -->
+  <rect x="50" y="280" width="250" height="200" fill="#37474f" stroke="#ff6f00" stroke-width="2" rx="3"/>
+  <text x="175" y="310" text-anchor="middle" fill="#ffab40" font-size="16" font-family="serif">火药配方</text>
+  <text x="175" y="350" text-anchor="middle" fill="#b0bec5" font-size="13" font-family="sans-serif">硫磺 + 硝石 + 木炭</text>
+  <text x="175" y="375" text-anchor="middle" fill="#b0bec5" font-size="13" font-family="sans-serif">S + KNO₃ + C</text>
+  <line x1="80" y1="400" x2="270" y2="400" stroke="#546e7a" stroke-width="1"/>
+  <line x1="80" y1="420" x2="260" y2="420" stroke="#546e7a" stroke-width="1"/>
+  <line x1="80" y1="440" x2="250" y2="440" stroke="#546e7a" stroke-width="1"/>
+  <!-- Firework particles -->
+  <circle cx="300" cy="250" r="3" fill="#ff5722" opacity="0.8"/>
+  <circle cx="320" cy="230" r="2" fill="#ff9800" opacity="0.7"/>
+  <circle cx="280" cy="240" r="2.5" fill="#ffc107" opacity="0.6"/>
+  <circle cx="1300" cy="250" r="3" fill="#ff5722" opacity="0.8"/>
+  <circle cx="1280" cy="230" r="2" fill="#ff9800" opacity="0.7"/>
+  <circle cx="1320" cy="240" r="2.5" fill="#ffc107" opacity="0.6"/>
+  <!-- Side exhibit -->
+  <rect x="1300" y="280" width="250" height="200" fill="#37474f" stroke="#ff6f00" stroke-width="2" rx="3"/>
+  <text x="1425" y="310" text-anchor="middle" fill="#ffab40" font-size="16" font-family="serif">军事应用</text>
+  <rect x="1380" y="340" width="90" height="50" fill="#455a64" stroke="#78909c" stroke-width="1" rx="3"/>
+  <text x="1425" y="370" text-anchor="middle" fill="#b0bec5" font-size="11" font-family="sans-serif">火炮</text>
+  <rect x="1380" y="410" width="90" height="50" fill="#455a64" stroke="#78909c" stroke-width="1" rx="3"/>
+  <text x="1425" y="440" text-anchor="middle" fill="#b0bec5" font-size="11" font-family="sans-serif">地雷</text>
+  <!-- Back arrow -->
+  <rect x="720" y="600" width="160" height="60" fill="rgba(82,196,26,0.15)" stroke="#52c41a" stroke-width="2" rx="30"/>
+  <text x="800" y="638" text-anchor="middle" fill="#52c41a" font-size="18" font-family="sans-serif">← 返回大厅</text>
+</svg>

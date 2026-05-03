@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a237e"/>
+      <stop offset="40%" stop-color="#283593"/>
+      <stop offset="70%" stop-color="#42a5f5"/>
+      <stop offset="100%" stop-color="#90caf9"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78909c"/>
+      <stop offset="100%" stop-color="#546e7a"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efebe9"/>
+      <stop offset="100%" stop-color="#d7ccc8"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d4037"/>
+      <stop offset="100%" stop-color="#4e342e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="400" fill="url(#sky)"/>
+
+  <!-- Stars -->
+  <circle cx="100" cy="60" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="250" cy="120" r="1.5" fill="#fff" opacity="0.6"/>
+  <circle cx="400" cy="40" r="2" fill="#fff" opacity="0.7"/>
+  <circle cx="600" cy="90" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="800" cy="30" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="1000" cy="100" r="1.5" fill="#fff" opacity="0.6"/>
+  <circle cx="1200" cy="50" r="2" fill="#fff" opacity="0.7"/>
+  <circle cx="1400" cy="80" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="1500" cy="110" r="2" fill="#fff" opacity="0.8"/>
+
+  <!-- Moon -->
+  <circle cx="1350" cy="80" r="35" fill="#fff9c4" opacity="0.9"/>
+  <circle cx="1360" cy="75" r="30" fill="#1a237e" opacity="0.3"/>
+
+  <!-- Ground -->
+  <rect y="400" width="1600" height="400" fill="url(#ground)"/>
+
+  <!-- Ground tiles -->
+  <line x1="0" y1="500" x2="1600" y2="500" stroke="#607d8b" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="600" x2="1600" y2="600" stroke="#607d8b" stroke-width="1" opacity="0.3"/>
+  <line x1="0" y1="700" x2="1600" y2="700" stroke="#607d8b" stroke-width="1" opacity="0.3"/>
+
+  <!-- Museum building -->
+  <rect x="400" y="120" width="800" height="380" fill="url(#building)" rx="5"/>
+
+  <!-- Roof -->
+  <polygon points="350,120 800,30 1250,120" fill="url(#roof)"/>
+  <rect x="760" y="40" width="80" height="80" fill="#4e342e"/>
+  <polygon points="740,40 800,5 860,40" fill="#3e2723"/>
+
+  <!-- Columns -->
+  <rect x="430" y="140" width="30" height="350" fill="#d7ccc8" rx="3"/>
+  <rect x="530" y="140" width="30" height="350" fill="#d7ccc8" rx="3"/>
+  <rect x="1040" y="140" width="30" height="350" fill="#d7ccc8" rx="3"/>
+  <rect x="1140" y="140" width="30" height="350" fill="#d7ccc8" rx="3"/>
+
+  <!-- Column tops -->
+  <rect x="425" y="130" width="40" height="15" fill="#bcaaa4" rx="2"/>
+  <rect x="525" y="130" width="40" height="15" fill="#bcaaa4" rx="2"/>
+  <rect x="1035" y="130" width="40" height="15" fill="#bcaaa4" rx="2"/>
+  <rect x="1135" y="130" width="40" height="15" fill="#bcaaa4" rx="2"/>
+
+  <!-- Main entrance -->
+  <rect x="680" y="280" width="240" height="220" fill="#3e2723" rx="5"/>
+  <rect x="690" y="290" width="105" height="210" fill="#1b5e20" opacity="0.3" rx="3"/>
+  <rect x="805" y="290" width="105" height="210" fill="#1b5e20" opacity="0.3" rx="3"/>
+
+  <!-- Door handles -->
+  <circle cx="790" cy="400" r="6" fill="#ffd54f"/>
+  <circle cx="810" cy="400" r="6" fill="#ffd54f"/>
+
+  <!-- Windows -->
+  <rect x="480" y="180" width="40" height="80" fill="#bbdefb" opacity="0.7" rx="3"/>
+  <rect x="1080" y="180" width="40" height="80" fill="#bbdefb" opacity="0.7" rx="3"/>
+
+  <!-- Sign -->
+  <rect x="620" y="200" width="360" height="60" fill="#4e342e" rx="5"/>
+  <text x="800" y="242" text-anchor="middle" fill="#ffd54f" font-size="32" font-family="serif" font-weight="bold">四大发明博物馆</text>
+
+  <!-- Steps -->
+  <rect x="640" y="490" width="320" height="10" fill="#bcaaa4"/>
+  <rect x="620" y="500" width="360" height="10" fill="#a1887f"/>
+  <rect x="600" y="510" width="400" height="10" fill="#8d6e63"/>
+
+  <!-- Lampposts -->
+  <rect x="280" y="300" width="8" height="200" fill="#455a64"/>
+  <circle cx="284" cy="295" r="15" fill="#fff9c4" opacity="0.8"/>
+  <circle cx="284" cy="295" r="20" fill="#fff9c4" opacity="0.2"/>
+
+  <rect x="1312" y="300" width="8" height="200" fill="#455a64"/>
+  <circle cx="1316" cy="295" r="15" fill="#fff9c4" opacity="0.8"/>
+  <circle cx="1316" cy="295" r="20" fill="#fff9c4" opacity="0.2"/>
+
+  <!-- Trees -->
+  <rect x="180" y="380" width="15" height="60" fill="#5d4037"/>
+  <ellipse cx="187" cy="360" rx="40" ry="50" fill="#2e7d32"/>
+  <ellipse cx="175" cy="340" rx="30" ry="35" fill="#388e3c"/>
+
+  <rect x="1405" y="380" width="15" height="60" fill="#5d4037"/>
+  <ellipse cx="1412" cy="360" rx="40" ry="50" fill="#2e7d32"/>
+  <ellipse cx="1400" cy="340" rx="30" ry="35" fill="#388e3c"/>
+</svg>
